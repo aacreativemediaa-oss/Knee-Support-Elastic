@@ -10,3 +10,11 @@ Sumber: video yang sudah siap disunting (Drive "New Task", 42.70 s, HEVC 1080×1
 Kualiti: render pada bitrate yang sama dengan sumber (≈ 18 Mb/s), 1080×1920, 60fps; bingkai video diekstrak sebagai PNG (tanpa mampatan JPEG).
 
 Contoh sebelum render: `samples/v9/contoh-v9.jpg`, `samples/v9/contoh-v9-frame0-hook.png`.
+
+## Hasil render (diukur)
+
+- `v9/renders/knee-support-elastic-v9_1080x1920_60fps.mp4`: H.264 1080×1920, 60/1 fps, 42.70 s, video ≈ 17.7 Mb/s (sumber 18.1 Mb/s HEVC), AAC 48 kHz 192 kb/s, **95.8 MB**.
+- Audio asal vs render: offset **0 sampel**, gain **0.9973 (−0.02 dB)** → audio asal kekal 100 %; keseluruhan −28.5 LUFS (sumber −28.6), puncak −10.0 dBFS (sama).
+- Kualiti: perbandingan crop 1:1 sumber vs render disemak — tiada kehilangan butiran yang ketara.
+- Frame dari fail render (0, 4.6, 6.6, 11.8, 16.4, 23.5, 28.9, 35.9, 38.5, 42.68) disemak; pills sebaris dengan hook.
+- Bunyi diukur, bukan didengar.
