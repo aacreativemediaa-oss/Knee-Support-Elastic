@@ -3,7 +3,7 @@
 Sumber: video yang sudah siap disunting (Drive "New Task", 42.70 s, HEVC 1080×1920 60fps ≈ 18 Mb/s, audio VO −28.6 LUFS). **Tiada perubahan** pada gambar, potongan atau audio asal (volume 100 %). Hanya ditambah:
 
 - **Headline hook** (Anton): sub hook **40px** "BERDIRI LAMA / JALAN 10,000 LANGKAH SEHARI?" + hook **75px** sebaris "LUTUT BOLEH INJURED!" — dari frame 0 hingga 5.3 s; bertukar merah + gegar pada *injured* (4.54 s). Blok pada y = 270 (zon selamat TikTok).
-- **Pills** (Montserrat 800, **35px**), setiap satu muncul pada ayat VO yang disebut, dipegang ≥ 1.4 s, di zon selamat atas TikTok (y ≈ 620–710, x 120–960):
+- **Pills** (Montserrat 800, **35px**), setiap satu muncul pada ayat VO yang disebut, dipegang ≥ 1.4 s, **sebaris dengan hook** (y ≈ 320; baris kedua 410), dalam zon selamat TikTok:
   Pakai knee support ni → Bukan sekadar compression → Spring sokongan kiri & kanan → Spring fleksibel → Kembali ke bentuk asal → Bantu pergerakan lutut → Naik tangga → Lutut rasa lebih ringan → Sejuk & breathable → Selesa pagi sampai petang → Kerja ✓ / Sukan ✓ → Ikut sizing chart → Komen berat badan / Kami cadangkan saiz → Harga tengah murah! → Tekan beg kuning ↓ / Check out sekarang.
 - **SFX** (sintesis, perlahan di bawah VO): impact pada hook, zap pada *injured*, whoosh pada 8 potongan asal video (dikesan automatik: 9.25, 11.76, 13.86, 17.30, 20.10, 24.35, 29.30, 37.22 s), pop setiap pill, ding pada *fleksibel* & *kembali ke bentuk asal*, cha-ching pada *murah*, impact pada *check out*.
 

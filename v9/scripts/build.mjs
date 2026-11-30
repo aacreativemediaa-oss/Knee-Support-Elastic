@@ -110,10 +110,10 @@ const ICON = {
   none: "",
 };
 // row placement: pairs that share a moment sit side by side or stack
-// pills sit in the upper safe band (TikTok: x 120–960 above y 840), clear of the right-hand button rail
-const ROW = { p11: { top: 620, dx: -150 }, p12: { top: 620, dx: 150 }, p14: { top: 620 }, p15: { top: 710 }, p17: { top: 620 }, p18: { top: 710 } };
+// pills sit on the same level as the hook line (hook headline centre ≈ y 359), inside the TikTok safe zone
+const ROW = { p11: { top: 320, dx: -150 }, p12: { top: 320, dx: 150 }, p14: { top: 320 }, p15: { top: 410 }, p17: { top: 320 }, p18: { top: 410 } };
 const pillHtml = pills.map(([id, s, e, text, style, icon]) => {
-  const pos = ROW[id] || { top: 620 };
+  const pos = ROW[id] || { top: 320 };
   const st = `top:${pos.top}px;${pos.dx ? `transform:translateX(${pos.dx}px);` : ""}`;
   return `    <div id="${id}" class="pw clip" data-start="${r(s)}" data-duration="${r(e - s)}" style="${st}"><span id="${id}i" class="pill ${style}">${ICON[icon] ? `<i>${ICON[icon]}</i>` : ""}<b>${text}</b></span></div>`;
 }).join("\n");
