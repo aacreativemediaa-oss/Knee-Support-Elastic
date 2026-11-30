@@ -1,0 +1,73 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    /* pills: Montserrat 800, 35px */
+    .pw { position: absolute; left: 0; width: 1080px; text-align: center; }
+    .pill { display: inline-flex; align-items: center; gap: 12px; font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 35px;
+      line-height: 1.15; letter-spacing: .01em; padding: 12px 30px 14px; border-radius: 999px; border: 4px solid #000;
+      box-shadow: 0 7px 0 rgba(0,0,0,.45); white-space: nowrap; }
+    .pill i { display: inline-block; width: 44px; height: 44px; }
+    .pill i svg { width: 44px; height: 44px; display: block; }
+    .pill.w { background: #fff; color: #111; }
+    .pill.y { background: #ffe600; color: #111; }
+    .pill.g { background: #39ff14; color: #000; }
+  </style>
+  <div id="root" data-composition-id="g-pills" data-width="1080" data-height="1920">
+    <div id="p01" class="pw clip" data-start="5.95" data-duration="1.4" style="top:620px;"><span id="p01i" class="pill w"><i><svg viewBox="0 0 76 76"><circle cx="38" cy="38" r="35" fill="#39ff14" stroke="#000" stroke-width="4"/><path d="M20 39 L33 52 L57 26" fill="none" stroke="#000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>Pakai knee support ni</b></span></div>
+    <div id="p02" class="pw clip" data-start="7.7" data-duration="1.52" style="top:620px;"><span id="p02i" class="pill w"><i><svg viewBox="0 0 76 76"><circle cx="38" cy="38" r="35" fill="#39ff14" stroke="#000" stroke-width="4"/><path d="M20 39 L33 52 L57 26" fill="none" stroke="#000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>Bukan sekadar compression</b></span></div>
+    <div id="p03" class="pw clip" data-start="11.2" data-duration="1.4" style="top:620px;"><span id="p03i" class="pill g"><i><svg viewBox="0 0 76 76"><path d="M14 10 Q62 18 14 26 Q62 34 14 42 Q62 50 14 58 Q62 66 38 70" fill="none" stroke="#111" stroke-width="7" stroke-linecap="round"/></svg></i><b>Spring sokongan kiri & kanan</b></span></div>
+    <div id="p04" class="pw clip" data-start="12.96" data-duration="1.4" style="top:620px;"><span id="p04i" class="pill g"><i><svg viewBox="0 0 76 76"><path d="M14 10 Q62 18 14 26 Q62 34 14 42 Q62 50 14 58 Q62 66 38 70" fill="none" stroke="#111" stroke-width="7" stroke-linecap="round"/></svg></i><b>Spring fleksibel</b></span></div>
+    <div id="p05" class="pw clip" data-start="15.6" data-duration="1.4" style="top:620px;"><span id="p05i" class="pill w"><i><svg viewBox="0 0 76 76"><circle cx="38" cy="38" r="35" fill="#39ff14" stroke="#000" stroke-width="4"/><path d="M20 39 L33 52 L57 26" fill="none" stroke="#000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>Kembali ke bentuk asal</b></span></div>
+    <div id="p06" class="pw clip" data-start="17.2" data-duration="1.4" style="top:620px;"><span id="p06i" class="pill w"><i><svg viewBox="0 0 76 76"><circle cx="38" cy="38" r="35" fill="#39ff14" stroke="#000" stroke-width="4"/><path d="M20 39 L33 52 L57 26" fill="none" stroke="#000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>Bantu pergerakan lutut</b></span></div>
+    <div id="p07" class="pw clip" data-start="19.66" data-duration="1.32" style="top:620px;"><span id="p07i" class="pill w"><i><svg viewBox="0 0 76 76"><path d="M6 70 H24 V52 H40 V34 H56 V16 H72" fill="none" stroke="#111" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/></svg></i><b>Naik tangga</b></span></div>
+    <div id="p08" class="pw clip" data-start="21.06" data-duration="1.4" style="top:620px;"><span id="p08i" class="pill g"><i><svg viewBox="0 0 76 76"><circle cx="38" cy="38" r="35" fill="#39ff14" stroke="#000" stroke-width="4"/><path d="M20 39 L33 52 L57 26" fill="none" stroke="#000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>Lutut rasa lebih ringan</b></span></div>
+    <div id="p09" class="pw clip" data-start="22.94" data-duration="1.56" style="top:620px;"><span id="p09i" class="pill g"><i><svg viewBox="0 0 76 76"><g fill="none" stroke="#111" stroke-width="7" stroke-linecap="round"><path d="M8 24 C22 12 34 36 48 24 S68 12 72 20"/><path d="M8 44 C22 32 34 56 48 44 S68 32 72 40"/><path d="M8 64 C22 52 34 76 48 64 S68 52 72 60"/></g></svg></i><b>Sejuk & breathable</b></span></div>
+    <div id="p10" class="pw clip" data-start="25.78" data-duration="1.4" style="top:620px;"><span id="p10i" class="pill w"><i><svg viewBox="0 0 76 76"><circle cx="38" cy="38" r="35" fill="#39ff14" stroke="#000" stroke-width="4"/><path d="M20 39 L33 52 L57 26" fill="none" stroke="#000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>Selesa pagi sampai petang</b></span></div>
+    <div id="p11" class="pw clip" data-start="27.74" data-duration="1.62" style="top:620px;transform:translateX(-150px);"><span id="p11i" class="pill w"><b>Kerja ✓</b></span></div>
+    <div id="p12" class="pw clip" data-start="28.7" data-duration="0.66" style="top:620px;transform:translateX(150px);"><span id="p12i" class="pill w"><b>Sukan ✓</b></span></div>
+    <div id="p13" class="pw clip" data-start="31.04" data-duration="1.4" style="top:620px;"><span id="p13i" class="pill w"><i><svg viewBox="0 0 76 76"><circle cx="38" cy="38" r="35" fill="#39ff14" stroke="#000" stroke-width="4"/><path d="M20 39 L33 52 L57 26" fill="none" stroke="#000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>Ikut sizing chart</b></span></div>
+    <div id="p14" class="pw clip" data-start="33.88" data-duration="3.04" style="top:620px;"><span id="p14i" class="pill w"><b>Komen berat badan</b></span></div>
+    <div id="p15" class="pw clip" data-start="35.36" data-duration="1.56" style="top:710px;"><span id="p15i" class="pill g"><i><svg viewBox="0 0 76 76"><circle cx="38" cy="38" r="35" fill="#39ff14" stroke="#000" stroke-width="4"/><path d="M20 39 L33 52 L57 26" fill="none" stroke="#000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>Kami cadangkan saiz</b></span></div>
+    <div id="p16" class="pw clip" data-start="37.62" data-duration="1.9" style="top:620px;"><span id="p16i" class="pill y"><b>Harga tengah murah!</b></span></div>
+    <div id="p17" class="pw clip" data-start="40.06" data-duration="2.64" style="top:620px;"><span id="p17i" class="pill y"><i><svg viewBox="0 0 76 76"><path d="M24 26 V20 Q24 8 38 8 Q52 8 52 20 V26" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round"/><path d="M10 26 H66 L70 70 H6 Z" fill="#ffc400" stroke="#111" stroke-width="5" stroke-linejoin="round"/></svg></i><b>Tekan beg kuning ↓</b></span></div>
+    <div id="p18" class="pw clip" data-start="40.62" data-duration="2.08" style="top:710px;"><span id="p18i" class="pill g"><b>Check out sekarang</b></span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p01i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 5.95);
+    tl.fromTo("#p01i", { opacity: 1 }, { opacity: 0, y: -14, duration: 0.14, ease: "power2.in", immediateRender: false }, 7.19);
+    tl.fromTo("#p02i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 7.7);
+    tl.fromTo("#p02i", { opacity: 1 }, { opacity: 0, y: -14, duration: 0.14, ease: "power2.in", immediateRender: false }, 9.06);
+    tl.fromTo("#p03i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 11.2);
+    tl.fromTo("#p03i", { opacity: 1 }, { opacity: 0, y: -14, duration: 0.14, ease: "power2.in", immediateRender: false }, 12.44);
+    tl.fromTo("#p04i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 12.96);
+    tl.fromTo("#p04i", { opacity: 1 }, { opacity: 0, y: -14, duration: 0.14, ease: "power2.in", immediateRender: false }, 14.2);
+    tl.fromTo("#p05i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 15.6);
+    tl.fromTo("#p05i", { opacity: 1 }, { opacity: 0, y: -14, duration: 0.14, ease: "power2.in", immediateRender: false }, 16.84);
+    tl.fromTo("#p06i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 17.2);
+    tl.fromTo("#p06i", { opacity: 1 }, { opacity: 0, y: -14, duration: 0.14, ease: "power2.in", immediateRender: false }, 18.44);
+    tl.fromTo("#p07i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 19.66);
+    tl.fromTo("#p07i", { opacity: 1 }, { opacity: 0, y: -14, duration: 0.14, ease: "power2.in", immediateRender: false }, 20.82);
+    tl.fromTo("#p08i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 21.06);
+    tl.fromTo("#p08i", { opacity: 1 }, { opacity: 0, y: -14, duration: 0.14, ease: "power2.in", immediateRender: false }, 22.3);
+    tl.fromTo("#p09i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 22.94);
+    tl.fromTo("#p09i", { opacity: 1 }, { opacity: 0, y: -14, duration: 0.14, ease: "power2.in", immediateRender: false }, 24.34);
+    tl.fromTo("#p10i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 25.78);
+    tl.fromTo("#p10i", { opacity: 1 }, { opacity: 0, y: -14, duration: 0.14, ease: "power2.in", immediateRender: false }, 27.02);
+    tl.fromTo("#p11i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 27.74);
+    tl.fromTo("#p11i", { opacity: 1 }, { opacity: 0, y: -14, duration: 0.14, ease: "power2.in", immediateRender: false }, 29.2);
+    tl.fromTo("#p12i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 28.7);
+    tl.fromTo("#p12i", { opacity: 1 }, { opacity: 0, y: -14, duration: 0.14, ease: "power2.in", immediateRender: false }, 29.2);
+    tl.fromTo("#p13i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 31.04);
+    tl.fromTo("#p13i", { opacity: 1 }, { opacity: 0, y: -14, duration: 0.14, ease: "power2.in", immediateRender: false }, 32.28);
+    tl.fromTo("#p14i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 33.88);
+    tl.fromTo("#p14i", { opacity: 1 }, { opacity: 0, y: -14, duration: 0.14, ease: "power2.in", immediateRender: false }, 36.76);
+    tl.fromTo("#p15i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 35.36);
+    tl.fromTo("#p15i", { opacity: 1 }, { opacity: 0, y: -14, duration: 0.14, ease: "power2.in", immediateRender: false }, 36.76);
+    tl.fromTo("#p16i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 37.62);
+    tl.fromTo("#p16i", { opacity: 1 }, { opacity: 0, y: -14, duration: 0.14, ease: "power2.in", immediateRender: false }, 39.36);
+    tl.fromTo("#p17i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 40.06);
+    tl.fromTo("#p18i", { opacity: 0, scale: 0.5, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.32, ease: "back.out(2.2)" }, 40.62);
+    window.__timelines["g-pills"] = tl;
+  </script>
+</template>

@@ -45,3 +45,9 @@ v8/assets/footage/
 v8/.hyperframes/
 v8/renders/*
 !v8/renders/knee-support-elastic-v8_1080x1920_60fps.mp4
+
+v9/node_modules
+v9/assets/footage/
+v9/.hyperframes/
+v9/renders/*
+!v9/renders/knee-support-elastic-v9_1080x1920_60fps.mp4

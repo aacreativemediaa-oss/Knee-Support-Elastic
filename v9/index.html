@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ms">
+  <head>
+    <meta charset="utf-8" />
+    <title>Knee Support Elastic — v9 (hook + pills + SFX)</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; background: #000; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #src { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; z-index: 1; }
+      #g-hook, #g-pills { z-index: 50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="42.7"
+      data-width="1080" data-height="1920" data-fps="60">
+      <!-- The finished edit, untouched: picture and its own audio (voice-over) at 100 % -->
+      <video id="src" class="clip" src="assets/footage/source.mov" data-start="0" data-duration="42.7" data-media-start="0"
+        data-track-index="0" data-has-audio="true" data-volume="1" playsinline></video>
+
+      <!-- Headline hook (75px) + sub hook (40px) -->
+      <div id="g-hook" data-composition-id="g-hook" data-composition-src="compositions/g-hook.html"
+        data-start="0" data-duration="5.3" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+
+      <!-- Pills (35px) -->
+      <div id="g-pills" data-composition-id="g-pills" data-composition-src="compositions/g-pills.html"
+        data-start="0" data-duration="42.7" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+
+      <!-- Sound effects (synthesised) -->
+      <audio id="sfx01" class="clip" src="assets/sfx/impact.wav"
+        data-start="0.02" data-duration="0.7" data-track-index="6" data-volume="0.18"></audio>
+      <audio id="sfx02" class="clip" src="assets/sfx/zap.wav"
+        data-start="4.5" data-duration="0.22" data-track-index="6" data-volume="0.12"></audio>
+      <audio id="sfx03" class="clip" src="assets/sfx/pop.wav"
+        data-start="5.95" data-duration="0.12" data-track-index="6" data-volume="0.14"></audio>
+      <audio id="sfx04" class="clip" src="assets/sfx/pop.wav"
+        data-start="7.7" data-duration="0.12" data-track-index="6" data-volume="0.14"></audio>
+      <audio id="sfx05" class="clip" src="assets/sfx/whoosh-a.wav"
+        data-start="9.05" data-duration="0.42" data-track-index="6" data-volume="0.11"></audio>
+      <audio id="sfx06" class="clip" src="assets/sfx/pop.wav"
+        data-start="11.2" data-duration="0.12" data-track-index="6" data-volume="0.14"></audio>
+      <audio id="sfx07" class="clip" src="assets/sfx/whoosh-b.wav"
+        data-start="11.56" data-duration="0.36" data-track-index="6" data-volume="0.11"></audio>
+      <audio id="sfx08" class="clip" src="assets/sfx/ding.wav"
+        data-start="13" data-duration="1.1" data-track-index="6" data-volume="0.09"></audio>
+      <audio id="sfx09" class="clip" src="assets/sfx/whoosh-a.wav"
+        data-start="13.66" data-duration="0.42" data-track-index="7" data-volume="0.11"></audio>
+      <audio id="sfx10" class="clip" src="assets/sfx/ding.wav"
+        data-start="15.64" data-duration="1.1" data-track-index="6" data-volume="0.09"></audio>
+      <audio id="sfx11" class="clip" src="assets/sfx/whoosh-b.wav"
+        data-start="17.1" data-duration="0.36" data-track-index="6" data-volume="0.11"></audio>
+      <audio id="sfx12" class="clip" src="assets/sfx/pop.wav"
+        data-start="19.66" data-duration="0.12" data-track-index="6" data-volume="0.14"></audio>
+      <audio id="sfx13" class="clip" src="assets/sfx/whoosh-a.wav"
+        data-start="19.9" data-duration="0.42" data-track-index="6" data-volume="0.11"></audio>
+      <audio id="sfx14" class="clip" src="assets/sfx/pop.wav"
+        data-start="21.06" data-duration="0.12" data-track-index="6" data-volume="0.14"></audio>
+      <audio id="sfx15" class="clip" src="assets/sfx/pop.wav"
+        data-start="22.94" data-duration="0.12" data-track-index="6" data-volume="0.14"></audio>
+      <audio id="sfx16" class="clip" src="assets/sfx/whoosh-b.wav"
+        data-start="24.15" data-duration="0.36" data-track-index="6" data-volume="0.11"></audio>
+      <audio id="sfx17" class="clip" src="assets/sfx/pop.wav"
+        data-start="25.78" data-duration="0.12" data-track-index="6" data-volume="0.14"></audio>
+      <audio id="sfx18" class="clip" src="assets/sfx/pop.wav"
+        data-start="27.74" data-duration="0.12" data-track-index="6" data-volume="0.14"></audio>
+      <audio id="sfx19" class="clip" src="assets/sfx/pop.wav"
+        data-start="28.7" data-duration="0.12" data-track-index="6" data-volume="0.14"></audio>
+      <audio id="sfx20" class="clip" src="assets/sfx/whoosh-a.wav"
+        data-start="29.1" data-duration="0.42" data-track-index="6" data-volume="0.11"></audio>
+      <audio id="sfx21" class="clip" src="assets/sfx/pop.wav"
+        data-start="31.04" data-duration="0.12" data-track-index="6" data-volume="0.14"></audio>
+      <audio id="sfx22" class="clip" src="assets/sfx/pop.wav"
+        data-start="33.88" data-duration="0.12" data-track-index="6" data-volume="0.14"></audio>
+      <audio id="sfx23" class="clip" src="assets/sfx/pop.wav"
+        data-start="35.36" data-duration="0.12" data-track-index="6" data-volume="0.14"></audio>
+      <audio id="sfx24" class="clip" src="assets/sfx/whoosh-b.wav"
+        data-start="37.02" data-duration="0.36" data-track-index="6" data-volume="0.11"></audio>
+      <audio id="sfx25" class="clip" src="assets/sfx/cha-ching.wav"
+        data-start="37.66" data-duration="1" data-track-index="6" data-volume="0.15"></audio>
+      <audio id="sfx26" class="clip" src="assets/sfx/pop.wav"
+        data-start="40.06" data-duration="0.12" data-track-index="6" data-volume="0.14"></audio>
+      <audio id="sfx27" class="clip" src="assets/sfx/impact.wav"
+        data-start="40.62" data-duration="0.7" data-track-index="6" data-volume="0.14"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
