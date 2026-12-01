@@ -1,0 +1,29 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/anton-latin.woff2") format("woff2"); font-weight: 400; }
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    #hk-t { position: absolute; left: 0; width: 1080px; top: 270px; text-align: center; }
+    .t { font-family: "Anton", sans-serif; text-transform: uppercase; color: #fff; letter-spacing: 1px;
+      -webkit-text-stroke: 7px #000; paint-order: stroke fill; text-shadow: 0 5px 0 rgba(0,0,0,.55); display: block; white-space: nowrap; }
+    /* sub hook 40px, hook 75px (one line) */
+    #hk-s { font-size: 40px; line-height: 1.2; }
+    #hk-h { font-size: 75px; line-height: 1.1; color: #ffe600; }
+  </style>
+  <div id="root" data-composition-id="g-hook" data-width="1080" data-height="1920">
+    <!-- Hook, on screen at frame 0: "Siapa suka pergi travel ataupun kerja banyak berjalan lebih 10,000 langkah sehari tu kan, korang wajib standby compression lutut ni" -->
+    <div id="hk-t" class="clip" data-start="0" data-duration="6.9">
+      <span id="hk-s" class="t">Suka travel / jalan 10,000 langkah sehari?</span>
+      <span id="hk-h" class="t">Wajib standby ni!</span>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hk-s", { scale: 1.06 }, { scale: 1, duration: 0.3, ease: "expo.out" }, 0);
+    tl.fromTo("#hk-h", { scale: 1.12 }, { scale: 1, duration: 0.36, ease: "expo.out" }, 0);
+    // "wajib" 5.08: the hook pops and turns green
+    tl.fromTo("#hk-h", { scale: 1 }, { keyframes: [{ scale: 1.14, duration: 0.1, ease: "power2.out" }, { scale: 1, duration: 0.2, ease: "back.out(2)" }], immediateRender: false }, 5.08);
+    tl.fromTo("#hk-h", { color: "#ffe600" }, { color: "#39ff14", duration: 0.08, ease: "none", immediateRender: false }, 5.08);
+    tl.fromTo("#hk-t", { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(10px)", duration: 0.18, ease: "power2.in", immediateRender: false }, 6.7);
+    window.__timelines["g-hook"] = tl;
+  </script>
+</template>

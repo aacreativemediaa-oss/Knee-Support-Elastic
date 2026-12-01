@@ -52,3 +52,8 @@ v9/.hyperframes/
 v9/renders/*
 !v9/renders/knee-support-elastic-v9_1080x1920_60fps.mp4
 .transcode-cache/
+v10/node_modules
+v10/assets/footage/
+v10/.hyperframes/
+v10/renders/*
+!v10/renders/knee-support-elastic-v10_1080x1920_60fps.mp4
