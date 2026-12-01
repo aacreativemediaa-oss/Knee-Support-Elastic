@@ -10,3 +10,10 @@ Sumber: video yang sudah siap disunting (Drive "New Task", 37.37 s, HEVC 1080×1
 Kualiti: render pada bitrate hampir sama dengan sumber (≈ 17.5 Mb/s), 1080×1920, 60fps; bingkai video diekstrak sebagai PNG.
 
 Contoh sebelum render: `samples/v10/contoh-v10.jpg`, `samples/v10/contoh-v10-frame0-hook.png`.
+
+## Hasil render (diukur)
+
+- `v10/renders/knee-support-elastic-v10_1080x1920_60fps.mp4`: H.264 1080×1920, 60/1 fps, 37.37 s, video ≈ 18.0 Mb/s (sumber 17.9 Mb/s HEVC), AAC 48 kHz 192 kb/s, **85.1 MB**.
+- Audio asal vs render: offset **0 sampel**, gain **0.9967 (−0.03 dB)** → audio asal kekal 100 %; keseluruhan −29.4 LUFS dan puncak −9.2 dBFS (sama dengan sumber). Baki bukan-VO (SFX) −17.9 dB berbanding VO (v9: −14.7 dB) → SFX lebih perlahan.
+- Frame dari fail render (0, 5.3, 7.8, 11.0, 16.9, 20.7, 22.6, 25.0, 32.8, 35.3, 37.34) disemak.
+- Bunyi diukur, bukan didengar.
