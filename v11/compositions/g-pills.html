@@ -1,0 +1,51 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .pw { position: absolute; left: 0; width: 1080px; text-align: center; }
+    /* pills: Montserrat 900, 30px */
+    .pill { display: inline-block; font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 30px; line-height: 1.2;
+      padding: 10px 26px 12px; border-radius: 999px; border: 4px solid #000; box-shadow: 0 6px 0 rgba(0,0,0,.45); white-space: nowrap; }
+    .pill.w { background: #fff; color: #111; }
+    .pill.g { background: #39ff14; color: #000; }
+    .pill.y { background: #ffe600; color: #111; }
+    .pill.x { background: #ff3b30; color: #fff; }
+  </style>
+  <div id="root" data-composition-id="g-pills" data-width="1080" data-height="1920">
+    <div id="p01" class="pw clip" data-start="7.64" data-duration="1.78" style="top:480px"><span id="p01i" class="pill w">Lipat pun boleh</span></div>
+    <div id="p02" class="pw clip" data-start="8.8" data-duration="0.62" style="top:552px"><span id="p02i" class="pill g">✓ Fleksibel je</span></div>
+    <div id="p03" class="pw clip" data-start="10.46" data-duration="3" style="top:480px"><span id="p03i" class="pill g">✓ Boost pergerakan</span></div>
+    <div id="p04" class="pw clip" data-start="12.1" data-duration="1.36" style="top:552px"><span id="p04i" class="pill w">Naik turun tangga</span></div>
+    <div id="p05" class="pw clip" data-start="14.24" data-duration="2.4" style="top:480px"><span id="p05i" class="pill w">Bahagian lutut</span></div>
+    <div id="p06" class="pw clip" data-start="15.46" data-duration="1.18" style="top:552px"><span id="p06i" class="pill g">✓ Cushion silikon lembut</span></div>
+    <div id="p07" class="pw clip" data-start="17.38" data-duration="2.44" style="top:480px"><span id="p07i" class="pill w">Bila melutut</span></div>
+    <div id="p08" class="pw clip" data-start="17.92" data-duration="1.9" style="top:552px"><span id="p08i" class="pill g">✓ Kurang impak pada sendi</span></div>
+    <div id="p09" class="pw clip" data-start="20.66" data-duration="2.28" style="top:480px"><span id="p09i" class="pill g">✓ Untuk sukan</span></div>
+    <div id="p10" class="pw clip" data-start="22.34" data-duration="0.6" style="top:552px"><span id="p10i" class="pill g">✓ Untuk harian</span></div>
+    <div id="p11" class="pw clip" data-start="28.4" data-duration="2.92" style="top:480px"><span id="p11i" class="pill y">Check out di beg kuning</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p01i", { opacity: 0, scale: 0.6, y: 18 }, { opacity: 1, scale: 1, y: 0, duration: 0.28, ease: "back.out(2)" }, 7.64);
+    tl.fromTo("#p01i", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 9.29);
+    tl.fromTo("#p02i", { opacity: 0, scale: 0.6, y: 18 }, { opacity: 1, scale: 1, y: 0, duration: 0.28, ease: "back.out(2)" }, 8.8);
+    tl.fromTo("#p02i", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 9.29);
+    tl.fromTo("#p03i", { opacity: 0, scale: 0.6, y: 18 }, { opacity: 1, scale: 1, y: 0, duration: 0.28, ease: "back.out(2)" }, 10.46);
+    tl.fromTo("#p03i", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 13.33);
+    tl.fromTo("#p04i", { opacity: 0, scale: 0.6, y: 18 }, { opacity: 1, scale: 1, y: 0, duration: 0.28, ease: "back.out(2)" }, 12.1);
+    tl.fromTo("#p04i", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 13.33);
+    tl.fromTo("#p05i", { opacity: 0, scale: 0.6, y: 18 }, { opacity: 1, scale: 1, y: 0, duration: 0.28, ease: "back.out(2)" }, 14.24);
+    tl.fromTo("#p05i", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 16.51);
+    tl.fromTo("#p06i", { opacity: 0, scale: 0.6, y: 18 }, { opacity: 1, scale: 1, y: 0, duration: 0.28, ease: "back.out(2)" }, 15.46);
+    tl.fromTo("#p06i", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 16.51);
+    tl.fromTo("#p07i", { opacity: 0, scale: 0.6, y: 18 }, { opacity: 1, scale: 1, y: 0, duration: 0.28, ease: "back.out(2)" }, 17.38);
+    tl.fromTo("#p07i", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 19.69);
+    tl.fromTo("#p08i", { opacity: 0, scale: 0.6, y: 18 }, { opacity: 1, scale: 1, y: 0, duration: 0.28, ease: "back.out(2)" }, 17.92);
+    tl.fromTo("#p08i", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 19.69);
+    tl.fromTo("#p09i", { opacity: 0, scale: 0.6, y: 18 }, { opacity: 1, scale: 1, y: 0, duration: 0.28, ease: "back.out(2)" }, 20.66);
+    tl.fromTo("#p09i", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 22.81);
+    tl.fromTo("#p10i", { opacity: 0, scale: 0.6, y: 18 }, { opacity: 1, scale: 1, y: 0, duration: 0.28, ease: "back.out(2)" }, 22.34);
+    tl.fromTo("#p10i", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 22.81);
+    tl.fromTo("#p11i", { opacity: 0, scale: 0.6, y: 18 }, { opacity: 1, scale: 1, y: 0, duration: 0.28, ease: "back.out(2)" }, 28.4);
+    window.__timelines["g-pills"] = tl;
+  </script>
+</template>

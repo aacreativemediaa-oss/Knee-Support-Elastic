@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ms">
+  <head>
+    <meta charset="utf-8" />
+    <title>Knee Support Elastic — v11 (Format C: hook + infografik/pills)</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; background: #000; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #src { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; z-index: 1; }
+      #g-hook, #g-info, #g-pills { z-index: 50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="31.32"
+      data-width="1080" data-height="1920" data-fps="60">
+      <!-- The finished edit, untouched: picture and its own audio (voice-over) at 100 % -->
+      <video id="src" class="clip" src="assets/footage/source.mov" data-start="0" data-duration="31.32" data-media-start="0"
+        data-track-index="0" data-has-audio="true" data-volume="1" playsinline></video>
+      <!-- Hook: chip + 2-line headline + sub-headline, until the first cut (3.65 s) -->
+      <div id="g-hook" data-composition-id="g-hook" data-composition-src="compositions/g-hook.html"
+        data-start="0" data-duration="3.64" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <!-- Infographics on their scenes (no pills meanwhile) -->
+      <div id="g-info" data-composition-id="g-info" data-composition-src="compositions/g-info.html"
+        data-start="0" data-duration="31.32" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <!-- Pills -->
+      <div id="g-pills" data-composition-id="g-pills" data-composition-src="compositions/g-pills.html"
+        data-start="0" data-duration="31.32" data-track-index="4" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

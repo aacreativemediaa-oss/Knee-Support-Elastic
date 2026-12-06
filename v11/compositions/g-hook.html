@@ -1,0 +1,38 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/anton-latin.woff2") format("woff2"); font-weight: 400; }
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .row { position: absolute; left: 0; width: 1080px; text-align: center; }
+    /* chip 30px */
+    #hk-c { top: 262px; }
+    #hk-ci { display: inline-block; font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 30px; line-height: 1.2; color: #111;
+      background: #ffe600; padding: 8px 22px 10px; border-radius: 10px; border: 4px solid #000; }
+    /* headline 75px, 2 lines: line 1 neon green, line 2 white; 6px black stroke */
+    #hk-t { top: 330px; }
+    .hl { display: block; font-family: "Anton", sans-serif; font-size: 75px; line-height: 1.12; text-transform: uppercase; letter-spacing: 1px;
+      -webkit-text-stroke: 6px #000; paint-order: stroke fill; text-shadow: 0 5px 0 rgba(0,0,0,.55); white-space: nowrap; }
+    #hk-l1 { color: #39ff14; } #hk-l2 { color: #fff; }
+    /* sub-headline 40px on a slanted block */
+    #hk-s { top: 520px; }
+    #hk-sb { display: inline-block; transform: rotate(-3deg); background: #ffe600; border: 4px solid #000; padding: 4px 26px 8px; box-shadow: 0 6px 0 rgba(0,0,0,.45); }
+    #hk-si { font-family: "Anton", sans-serif; font-size: 40px; line-height: 1.2; text-transform: uppercase; color: #111; }
+  </style>
+  <div id="root" data-composition-id="g-hook" data-width="1080" data-height="1920">
+    <!-- Hook from the opening line: "Korang pakai knee support ni, nak berdiri 10 jam pun takde hal punya" -->
+    <div id="hk" class="clip" data-start="0" data-duration="3.64">
+      <div id="hk-c" class="row"><span id="hk-ci">KNEE SUPPORT ELASTIC</span></div>
+      <div id="hk-t" class="row"><span id="hk-l1" class="hl">Nak berdiri 10 jam?</span><span id="hk-l2" class="hl">Pakai knee support ni</span></div>
+      <div id="hk-s" class="row"><span id="hk-sb"><span id="hk-si">Takde hal punya!</span></span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hk-ci", { scale: 0.8 }, { scale: 1, duration: 0.3, ease: "back.out(2)" }, 0);
+    tl.fromTo("#hk-l1", { scale: 1.1 }, { scale: 1, duration: 0.34, ease: "expo.out" }, 0);
+    tl.fromTo("#hk-l2", { scale: 1.1 }, { scale: 1, duration: 0.38, ease: "expo.out" }, 0);
+    // sub-headline lands when the VO says it ("takde hal punya" 2.62 s)
+    tl.fromTo("#hk-sb", { opacity: 0, scale: 1.6, rotation: -10 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.24, ease: "power4.in" }, 2.6);
+    tl.fromTo("#hk", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 3.5);
+    window.__timelines["g-hook"] = tl;
+  </script>
+</template>

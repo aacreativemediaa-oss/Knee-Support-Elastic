@@ -1,0 +1,72 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/anton-latin.woff2") format("woff2"); font-weight: 400; }
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .row { position: absolute; left: 0; width: 1080px; text-align: center; }
+    .lab { display: inline-block; font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 30px; line-height: 1.2;
+      padding: 10px 26px 12px; border-radius: 999px; border: 4px solid #000; box-shadow: 0 6px 0 rgba(0,0,0,.45); white-space: nowrap; }
+    .t75 { font-family: "Anton", sans-serif; text-transform: uppercase; -webkit-text-stroke: 0; }
+    /* 1 · elastic band (3.66–7.12): tracked outline on the front view + label */
+    #eb-ol { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #eb-l { top: 300px; }
+    #eb-li { background: #39ff14; color: #000; }
+    /* 2 · price tag (22.94–25.42) */
+    #pr-tag { position: absolute; left: 190px; top: 480px; width: 700px; height: 330px; }
+    #pr-bg { position: absolute; inset: 0; }
+    #pr-tx { position: absolute; left: 110px; right: 30px; top: 70px; text-align: center; }
+    #pr-p1 { display: block; font-size: 40px; color: #111; line-height: 1.1; }
+    #pr-p2 { display: block; font-size: 75px; color: #e0161b; line-height: 1.05; }
+    #pr-rg { position: absolute; left: 0; width: 1080px; top: 860px; text-align: center; }
+    #pr-rgi { display: inline-block; font-family: "Anton", sans-serif; font-size: 40px; text-transform: uppercase; color: #fff; background: #ff3b30;
+      padding: 6px 26px 10px; border: 4px solid #000; border-radius: 12px; transform: rotate(-4deg); box-shadow: 0 6px 0 rgba(0,0,0,.45); }
+    /* 3 · sizing chart (25.42–27.46): the real chart */
+    #sz-l { top: 480px; }
+    #sz-li { background: #ffe600; color: #111; }
+    #sz-card { position: absolute; left: 240px; top: 560px; width: 600px; height: 608px; border-radius: 22px; overflow: hidden; border: 7px solid #fff; box-shadow: 0 12px 0 rgba(0,0,0,.45); background: #fff; }
+    #sz-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  </style>
+  <div id="root" data-composition-id="g-info" data-width="1080" data-height="1920">
+    <!-- 1 · "dekat belah kiri dan kanan ni, dia ada besi elastik tau": the elastic band strip on the front view (cut 5.95), then the side close-up -->
+    <div id="eb-lb" class="clip" data-start="4.34" data-duration="2.74"><div id="eb-l" class="row"><span id="eb-li" class="lab">Besi elastik kiri &amp; kanan</span></div></div>
+    <div id="eb-olc" class="clip" data-start="3.9" data-duration="2.04" data-layout-ignore>
+      <svg id="eb-ol" viewBox="0 0 1080 1920"><g id="eb-loop"><rect id="eb-rect" x="516" y="486" width="200" height="1250" rx="100" ry="100" pathLength="1"
+        fill="none" stroke="#ffc400" stroke-opacity="0.9" stroke-width="28" stroke-dasharray="1 1"/></g></svg>
+    </div>
+    <!-- 2 · "Harga tengah murah tau sekarang. Rugi tak grab." -->
+    <div id="pr" class="clip" data-start="22.94" data-duration="2.46">
+      <div id="pr-tag">
+        <svg id="pr-bg" viewBox="0 0 700 330"><path d="M100 16 H674 Q690 16 690 32 V298 Q690 314 674 314 H100 L10 165 Z" fill="#ffe600" stroke="#000" stroke-width="10" stroke-linejoin="round"/><circle cx="90" cy="165" r="22" fill="#000"/></svg>
+        <div id="pr-tx"><span id="pr-p1" class="t75">Harga tengah</span><span id="pr-p2" class="t75">Murah!</span></div>
+      </div>
+      <div id="pr-rg"><span id="pr-rgi">Rugi tak grab!</span></div>
+    </div>
+    <!-- 3 · "Korang boleh check size ikut sizing chart ni" -->
+    <div id="sz" class="clip" data-start="25.42" data-duration="2.02">
+      <div id="sz-l" class="row"><span id="sz-li" class="lab">Check size ikut sizing chart</span></div>
+      <div id="sz-card"><img src="assets/img/sizing-chart.jpg" alt="Sizing chart" /></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // 1 · outline draws on as the hand turns the front to camera, then follows it (tracked from the source, px)
+    tl.fromTo("#eb-rect", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out" }, 3.92);
+    tl.fromTo("#eb-loop", { x: 0, y: 0 }, { keyframes: [
+      { x: 30, y: -2, duration: 0.1, ease: "none" }, { x: 58, y: 0, duration: 0.1, ease: "none" }, { x: 60, y: 3, duration: 0.2, ease: "none" },
+      { x: 54, y: 10, duration: 0.2, ease: "none" }, { x: 58, y: 12, duration: 0.2, ease: "none" }, { x: 30, y: 4, duration: 0.1, ease: "none" },
+      { x: -42, y: -18, duration: 0.2, ease: "none" }, { x: -50, y: -40, duration: 0.2, ease: "none" }, { x: -54, y: -66, duration: 0.2, ease: "none" },
+      { x: -60, y: -66, duration: 0.3, ease: "none" }, { x: -58, y: -100, duration: 0.25, ease: "none" }
+    ], immediateRender: false }, 3.86);
+    tl.fromTo("#eb-li", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2)" }, 4.36);
+    tl.fromTo("#eb-li", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 6.95);
+    // 2 · price tag on "harga", shakes on "murah"; red stamp on "rugi"
+    tl.fromTo("#pr-tag", { scale: 2, opacity: 0, rotation: -10 }, { scale: 1, opacity: 1, rotation: -4, duration: 0.2, ease: "power4.in" }, 22.96);
+    tl.fromTo("#pr-tag", { rotation: -4 }, { keyframes: [{ rotation: 3, duration: 0.06 }, { rotation: -6, duration: 0.06 }, { rotation: 1, duration: 0.06 }, { rotation: -4, duration: 0.08 }], immediateRender: false }, 23.9);
+    tl.fromTo("#pr-rgi", { opacity: 0, scale: 1.8 }, { opacity: 1, scale: 1, duration: 0.2, ease: "power4.in" }, 24.42);
+    tl.fromTo("#pr", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 25.28);
+    // 3 · sizing chart slides up
+    tl.fromTo("#sz-li", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2)" }, 25.44);
+    tl.fromTo("#sz-card", { y: 700, rotation: 4 }, { y: 0, rotation: 0, duration: 0.5, ease: "expo.out" }, 25.44);
+    tl.fromTo("#sz", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 27.32);
+    window.__timelines["g-info"] = tl;
+  </script>
+</template>
