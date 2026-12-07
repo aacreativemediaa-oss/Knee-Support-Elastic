@@ -29,3 +29,10 @@ Teks tambahan (bukan dari VO): chip "KNEE SUPPORT ELASTIC"; label VS "✓ Ada sp
 Kualiti: H.264 CRF 14, 1080×1920, 60fps, bingkai sumber diekstrak sebagai PNG.
 
 Contoh sebelum render: `samples/v12/contoh-v12.jpg`, `samples/v12/contoh-v12-hook.png`.
+
+## Hasil render (diukur)
+
+- `final/knee-support-elastic-v12_1080x1920_60fps.mp4` (Git LFS): H.264 CRF 14, 1080×1920, 60/1 fps, 38.35 s, video ≈ 29.3 Mb/s, AAC 48 kHz 192 kb/s, **141.3 MB**.
+- Audio asal vs render: offset **0 sampel**, gain **0.9968 (−0.03 dB)**, baki −33.0 dB (tiada SFX) → audio asal kekal 100 %; −28.2 LUFS / puncak −10.8 dBFS (sama dengan sumber).
+- SSIM berbanding sumber: **0.990** pada kawasan tanpa overlay (y 1300–1920, sepanjang video); 0.970 seluruh bingkai (termasuk overlay).
+- Frame dari fail render (0, 3.0, 5.3, 8.6, 10.0, 14.8, 16.6, 22.6, 25.0, 28.8, 31.8, 38.32) disemak.
