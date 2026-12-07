@@ -21,7 +21,7 @@ Pembetulan whisper: "jenis support" / "ni support" → *knee support*; "lengoh" 
 | 18.0–22.9 | Pills | Berdiri lama / Berjalan jauh / Naik turun tangga (y 480/552/624) → semua bertukar hijau ✓ pada *steady* |
 | 22.9–25.4 | **Infografik silicone cushion** | Label "Cushion silikon di kepala lutut" + bulatan kuning di sekeliling cushion (dijejak) |
 | 26.3–29.3 | Pills | Melutut kat lantai / ✓ Selesa sangat / ✓ Tak beri impact |
-| 29.3–32.6 | **Infografik tag harga** | Chip "Hujung tahun ni!" · tag "HARGA TENGAH / MURAH!" · cop merah "RUGI SANGAT TAK GRAB!" |
+| 29.3–32.6 | **Infografik tag harga** | Chip "Hujung tahun ni!" · tag "HARGA TENGAH / MURAH!" (kotak 444×196, muat dengan tulisan) · cop merah "RUGI SANGAT TAK GRAB!" |
 | 33.1–38.3 | Pills CTA | Tekan beg kuning ↓ (kuning) / Check out sekarang (hijau) — hingga akhir |
 
 Teks tambahan (bukan dari VO): chip "KNEE SUPPORT ELASTIC"; label VS "✓ Ada spring".
