@@ -1,0 +1,145 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/anton-latin.woff2") format("woff2"); font-weight: 400; }
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .row { position: absolute; left: 0; width: 1080px; text-align: center; }
+    .lab { display: inline-block; font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 30px; line-height: 1.2;
+      padding: 10px 26px 12px; border-radius: 999px; border: 4px solid #000; box-shadow: 0 6px 0 rgba(0,0,0,.45); white-space: nowrap; }
+    .lab.g { background: #39ff14; color: #000; } .lab.w { background: #fff; color: #111; } .lab.y { background: #ffe600; color: #111; } .lab.x { background: #ff3b30; color: #fff; }
+    .t75 { font-family: "Anton", sans-serif; text-transform: uppercase; }
+    .ol { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    /* 1 · spring sokongan (4.00–10.4) */
+    #eb-l { top: 300px; }
+    /* 2 · new vs ordinary (15.50–17.18): over the letterboxed split screen */
+    .vsl { position: absolute; top: 300px; width: 540px; text-align: center; }
+    #vs-a { left: 0; } #vs-b { left: 540px; }
+    #vs-c { position: absolute; left: 490px; top: 290px; width: 100px; height: 100px; border-radius: 50%; background: #ffe600; border: 5px solid #000;
+      display: flex; align-items: center; justify-content: center; font-family: "Anton", sans-serif; font-size: 40px; color: #111; }
+    /* 3 · silicone cushion (22.94–25.3) */
+    #si-l { top: 300px; }
+    /* 4 · price tag (29.26–32.5) */
+    #pr-c { top: 400px; }
+    #pr-tag { position: absolute; left: 190px; top: 480px; width: 700px; height: 330px; }
+    #pr-bg { position: absolute; inset: 0; }
+    #pr-tx { position: absolute; left: 110px; right: 30px; top: 70px; text-align: center; }
+    #pr-p1 { display: block; font-size: 40px; color: #111; line-height: 1.1; }
+    #pr-p2 { display: block; font-size: 75px; color: #e0161b; line-height: 1.05; }
+    #pr-rg { position: absolute; left: 0; width: 1080px; top: 860px; text-align: center; }
+    #pr-rgi { display: inline-block; font-family: "Anton", sans-serif; font-size: 40px; text-transform: uppercase; color: #fff; background: #ff3b30;
+      padding: 6px 26px 10px; border: 4px solid #000; border-radius: 12px; transform: rotate(-4deg); box-shadow: 0 6px 0 rgba(0,0,0,.45); }
+  </style>
+  <div id="root" data-composition-id="g-info" data-width="1080" data-height="1920">
+    <!-- 1 · "dekat bahagian tepi ni, dia ada spring sokongan … tengok macam keras je kan? … dia fleksibel sangat" -->
+    <div id="eb" class="clip" data-start="4.0" data-duration="6.4">
+      <div id="eb-l" class="row"><span id="eb-l1" class="lab g">Spring sokongan di tepi</span></div>
+    </div>
+    <div id="eb-olc" class="clip" data-start="6.68" data-duration="2.98" data-layout-ignore>
+      <svg class="ol" viewBox="0 0 1080 1920"><g id="eb-loop"><rect id="eb-rect" x="516" y="462" width="196" height="1244" rx="98" ry="98" pathLength="1"
+        fill="none" stroke="#ffc400" stroke-opacity="0.9" stroke-width="28" stroke-dasharray="1 1"/></g></svg>
+    </div>
+    <!-- 2 · "Beza dengan knee support biasa yang lembik ni" -->
+    <div id="vs" class="clip" data-start="15.5" data-duration="1.9">
+      <div id="vs-a" class="vsl"><span id="vs-ai" class="lab g">✓ Ada spring</span></div>
+      <div id="vs-b" class="vsl"><span id="vs-bi" class="lab x">✗ Biasa, lembik</span></div>
+      <div id="vs-c">VS</div>
+    </div>
+    <!-- 3 · "Siap ada cushion silikon dekat kepala lutut ni" -->
+    <div id="si" class="clip" data-start="22.94" data-duration="2.5">
+      <div id="si-l" class="row"><span id="si-li" class="lab g">Cushion silikon di kepala lutut</span></div>
+    </div>
+    <div id="si-olc" class="clip" data-start="23.44" data-duration="2.0" data-layout-ignore>
+      <svg class="ol" viewBox="0 0 1080 1920"><g id="si-loop"><ellipse id="si-e" cx="592" cy="874" rx="290" ry="390" pathLength="1"
+        fill="none" stroke="#ffc400" stroke-opacity="0.9" stroke-width="28" stroke-dasharray="1 1"/></g></svg>
+    </div>
+    <!-- 4 · "Hujung tahun ni harga tengah murah tau. Rugi sangat korang tak grab." -->
+    <div id="pr" class="clip" data-start="29.26" data-duration="3.38">
+      <div id="pr-c" class="row"><span id="pr-ci" class="lab y">Hujung tahun ni!</span></div>
+      <div id="pr-tag">
+        <svg id="pr-bg" viewBox="0 0 700 330"><path d="M100 16 H674 Q690 16 690 32 V298 Q690 314 674 314 H100 L10 165 Z" fill="#ffe600" stroke="#000" stroke-width="10" stroke-linejoin="round"/><circle cx="90" cy="165" r="22" fill="#000"/></svg>
+        <div id="pr-tx"><span id="pr-p1" class="t75">Harga tengah</span><span id="pr-p2" class="t75">Murah!</span></div>
+      </div>
+      <div id="pr-rg"><span id="pr-rgi">Rugi sangat tak grab!</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // 1 · label changes with the VO: "spring sokongan" 5.62 → "nampak keras?" 7.34 → "fleksibel sangat" 9.70
+    tl.fromTo("#eb-l1", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2)" }, 4.02);
+    tl.set("#eb-l1", { backgroundColor: "#ffffff", textContent: "Nampak keras je?" }, 7.34);
+    tl.fromTo("#eb-l1", { scale: 0.8 }, { scale: 1, duration: 0.24, ease: "back.out(2)", immediateRender: false }, 7.34);
+    tl.set("#eb-l1", { backgroundColor: "#39ff14", textContent: "✓ Tapi fleksibel sangat!" }, 9.70);
+    tl.fromTo("#eb-l1", { scale: 0.8 }, { scale: 1, duration: 0.24, ease: "back.out(2)", immediateRender: false }, 9.70);
+    tl.fromTo("#eb-l1", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 10.27);
+    // outline on the elastic band strip of the front view (tracked from the source, smoothed, px)
+    tl.fromTo("#eb-rect", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out" }, 6.7);
+    tl.fromTo("#eb-loop", { x: 42, y: -69 }, { keyframes: [
+      { x: 24, y: -72, duration: 0.1, ease: "none" },
+      { x: 24, y: -60, duration: 0.1, ease: "none" },
+      { x: 42, y: -48, duration: 0.1, ease: "none" },
+      { x: 42, y: -24, duration: 0.1, ease: "none" },
+      { x: 37, y: -12, duration: 0.1, ease: "none" },
+      { x: 18, y: -6, duration: 0.1, ease: "none" },
+      { x: 0, y: 0, duration: 0.1, ease: "none" },
+      { x: 0, y: 6, duration: 0.1, ease: "none" },
+      { x: 12, y: 24, duration: 0.1, ease: "none" },
+      { x: 48, y: 30, duration: 0.1, ease: "none" },
+      { x: 48, y: 36, duration: 0.1, ease: "none" },
+      { x: 48, y: 36, duration: 0.1, ease: "none" },
+      { x: 48, y: 42, duration: 0.1, ease: "none" },
+      { x: 48, y: 42, duration: 0.1, ease: "none" },
+      { x: 54, y: 42, duration: 0.1, ease: "none" },
+      { x: 48, y: 30, duration: 0.1, ease: "none" },
+      { x: -6, y: 24, duration: 0.1, ease: "none" },
+      { x: -41, y: -6, duration: 0.1, ease: "none" },
+      { x: -41, y: -66, duration: 0.1, ease: "none" },
+      { x: -29, y: -72, duration: 0.1, ease: "none" },
+      { x: -29, y: -72, duration: 0.1, ease: "none" },
+      { x: -54, y: -42, duration: 0.1, ease: "none" },
+      { x: -59, y: -42, duration: 0.1, ease: "none" },
+      { x: -60, y: -54, duration: 0.1, ease: "none" },
+      { x: -60, y: -54, duration: 0.1, ease: "none" },
+      { x: -60, y: -54, duration: 0.1, ease: "none" },
+      { x: -60, y: -78, duration: 0.1, ease: "none" },
+      { x: -65, y: -78, duration: 0.1, ease: "none" },
+      { x: -66, y: -87, duration: 0.1, ease: "none" }
+    ], immediateRender: false }, 6.7);
+    // 2 · VS labels
+    tl.fromTo("#vs-ai", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2)" }, 15.52);
+    tl.fromTo("#vs-c", { scale: 0 }, { scale: 1, duration: 0.28, ease: "back.out(2)" }, 15.9);
+    tl.fromTo("#vs-bi", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2)" }, 16.3);
+    tl.fromTo("#vs", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 17.26);
+    // 3 · silicone cushion: label + tracked ellipse
+    tl.fromTo("#si-li", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2)" }, 23.44);
+    tl.fromTo("#si-e", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out" }, 23.46);
+    tl.fromTo("#si-loop", { x: 0, y: 0 }, { keyframes: [
+      { x: 30, y: 24, duration: 0.1, ease: "none" },
+      { x: 50, y: 68, duration: 0.1, ease: "none" },
+      { x: 50, y: 72, duration: 0.1, ease: "none" },
+      { x: 58, y: 76, duration: 0.1, ease: "none" },
+      { x: 78, y: 96, duration: 0.1, ease: "none" },
+      { x: 94, y: 120, duration: 0.1, ease: "none" },
+      { x: 94, y: 132, duration: 0.1, ease: "none" },
+      { x: 10, y: 148, duration: 0.1, ease: "none" },
+      { x: 10, y: 148, duration: 0.1, ease: "none" },
+      { x: -46, y: 112, duration: 0.1, ease: "none" },
+      { x: -62, y: 84, duration: 0.1, ease: "none" },
+      { x: -82, y: 60, duration: 0.1, ease: "none" },
+      { x: -82, y: 24, duration: 0.1, ease: "none" },
+      { x: -70, y: -20, duration: 0.1, ease: "none" },
+      { x: -38, y: -44, duration: 0.1, ease: "none" },
+      { x: -14, y: -44, duration: 0.1, ease: "none" },
+      { x: 2, y: -24, duration: 0.1, ease: "none" },
+      { x: 10, y: 24, duration: 0.1, ease: "none" },
+      { x: 10, y: 38, duration: 0.1, ease: "none" }
+    ], immediateRender: false }, 23.45);
+    tl.fromTo("#si", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 25.3);
+    tl.fromTo("#si-olc", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 25.3);
+    // 4 · price: chip on "hujung tahun", tag on "harga", shake on "murah", red stamp on "rugi"
+    tl.fromTo("#pr-ci", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2)" }, 29.28);
+    tl.fromTo("#pr-tag", { scale: 2, opacity: 0, rotation: -10 }, { scale: 1, opacity: 1, rotation: -4, duration: 0.2, ease: "power4.in" }, 30.32);
+    tl.fromTo("#pr-tag", { rotation: -4 }, { keyframes: [{ rotation: 3, duration: 0.06 }, { rotation: -6, duration: 0.06 }, { rotation: 1, duration: 0.06 }, { rotation: -4, duration: 0.08 }], immediateRender: false }, 30.72);
+    tl.fromTo("#pr-rgi", { opacity: 0, scale: 1.8 }, { opacity: 1, scale: 1, duration: 0.2, ease: "power4.in" }, 31.36);
+    tl.fromTo("#pr", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 32.5);
+    window.__timelines["g-info"] = tl;
+  </script>
+</template>
