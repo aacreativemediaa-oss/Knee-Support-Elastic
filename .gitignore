@@ -3,60 +3,50 @@ assets/footage/
 .hyperframes/
 renders/*
 !renders/.gitkeep
-!renders/knee-support-elastic_1080x1920_60fps.mp4
 v2/node_modules
 v2/assets/footage/
 v2/.hyperframes/
 v2/renders/*
-!v2/renders/knee-support-elastic-v2_1080x1920_60fps.mp4
 
 v3/node_modules
 v3/assets/footage/
 v3/.hyperframes/
 v3/renders/*
-!v3/renders/knee-support-elastic-v3_1080x1920_60fps.mp4
 
 v4/node_modules
 v4/assets/footage/
 v4/.hyperframes/
 v4/renders/*
-!v4/renders/knee-support-elastic-v4_1080x1920_60fps.mp4
 
 v5/node_modules
 v5/assets/footage/
 v5/.hyperframes/
 v5/renders/*
-!v5/renders/knee-support-elastic-v5_1080x1920_60fps.mp4
 
 v6/node_modules
 v6/assets/footage/
 v6/.hyperframes/
 v6/renders/*
-!v6/renders/knee-support-elastic-v6_1080x1920_60fps.mp4
 
 v7/node_modules
 v7/assets/footage/
 v7/.hyperframes/
 v7/renders/*
-!v7/renders/knee-support-elastic-v7_1080x1920_60fps.mp4
 
 v8/node_modules
 v8/assets/footage/
 v8/.hyperframes/
 v8/renders/*
-!v8/renders/knee-support-elastic-v8_1080x1920_60fps.mp4
 
 v9/node_modules
 v9/assets/footage/
 v9/.hyperframes/
 v9/renders/*
-!v9/renders/knee-support-elastic-v9_1080x1920_60fps.mp4
 .transcode-cache/
 v10/node_modules
 v10/assets/footage/
 v10/.hyperframes/
 v10/renders/*
-!v10/renders/knee-support-elastic-v10_1080x1920_60fps.mp4
 v11/node_modules
 v11/assets/footage/
 v11/.hyperframes/
@@ -65,3 +55,4 @@ v12/node_modules
 v12/assets/footage/
 v12/.hyperframes/
 v12/renders/*
+final/*.mp4
