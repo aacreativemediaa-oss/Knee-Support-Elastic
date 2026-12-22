@@ -56,3 +56,8 @@ v12/assets/footage/
 v12/.hyperframes/
 v12/renders/*
 final/*.mp4
+v13/node_modules
+v13/assets/footage/
+v13/.hyperframes/
+v13/renders/*
+v13/snap/

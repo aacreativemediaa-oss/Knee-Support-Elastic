@@ -1,0 +1,28 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/anton-latin.woff2") format("woff2"); font-weight: 400; }
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    /* headline hook: Anton 74px, uppercase, 2 lines, centred in the safe area, top ≥ 160 */
+    #hk-t { position: absolute; left: 60px; width: 880px; top: 166px; text-align: center; }
+    .hl { display: block; font-family: "Anton", sans-serif; font-size: 74px; line-height: 1.04; text-transform: uppercase; color: #fff;
+      -webkit-text-stroke: 12px #000; paint-order: stroke fill; text-shadow: 0 5px 0 rgba(0,0,0,.6); white-space: nowrap; letter-spacing: 1px; word-spacing: 10px; }
+    .hk { display: inline-block; color: #ffe600; }
+    #hk-k2 { margin-right: 16px; }
+  </style>
+  <div id="root" data-composition-id="g-hook" data-width="1080" data-height="1920">
+    <!-- Opening line: "Kalau korang rajin pergi travel, korang wajib bawa knee compression ni." -->
+    <div id="hk" class="clip" data-start="0" data-duration="3.25">
+      <div id="hk-t"><span id="hk-l1" class="hl">Rajin pergi&nbsp;<span id="hk-k1" class="hk">travel</span>?</span><span id="hk-l2" class="hl"><span id="hk-k2" class="hk">Wajib bawa</span>&nbsp;ni!</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hk-l1", { opacity: 0, scale: 1.15 }, { opacity: 1, scale: 1, duration: 0.3, ease: "expo.out" }, 0);
+    tl.fromTo("#hk-l2", { opacity: 0, scale: 1.15 }, { opacity: 1, scale: 1, duration: 0.3, ease: "expo.out" }, 0.06);
+    // keywords pulse when said: "travel" 0.74, "wajib bawa" 1.76
+    tl.fromTo("#hk-k1", { scale: 1 }, { keyframes: [{ scale: 1.14, duration: 0.1 }, { scale: 1, duration: 0.2 }], immediateRender: false }, 0.74);
+    tl.fromTo("#hk-k2", { scale: 1 }, { keyframes: [{ scale: 1.14, duration: 0.1 }, { scale: 1, duration: 0.2 }], immediateRender: false }, 1.76);
+    tl.fromTo("#hk-t", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power2.in", immediateRender: false }, 3.03);
+    window.__timelines["g-hook"] = tl;
+  </script>
+</template>
