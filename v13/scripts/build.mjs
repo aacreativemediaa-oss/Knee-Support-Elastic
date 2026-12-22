@@ -5,6 +5,7 @@
 // pills ✓ 30px (yellow), tiles 30px (white = lama/neutral, yellow = baru), small labels 20px.
 // One panel at a time; enters on the VO word; keyword pulses when said; fades out 0.22 s before the next panel.
 // TikTok safe area: top ≥ 160, bottom ≤ 1440, x 60–940 (panels centred on x = 500).
+// All panels sit at one level (top y = 1110), as requested; only the hook is at the top.
 // Run: node scripts/build.mjs
 import fs from "node:fs";
 
@@ -21,29 +22,29 @@ const HOOK = { end: 3.25, l1: ["Rajin pergi ", "travel", "?"], l2: ["", "Wajib b
 // ── Panels. moves: [[time, top]] (first entry = start position). rows: elements of the panel.
 // row kinds: chip (with the panel), title [pre, key, post] (key pulses at `pulse`), pill ✓ (at), tiles (stack lama → baru)
 const panels = [
-  { id: "p1", s: 3.94, e: 12.95, moves: [[3.94, 172], [11.427, 430]],
+  { id: "p1", s: 3.94, e: 12.95, moves: [[3.94, 1110]],
     chip: "Biasa vs terbaru",
     stack: { old: "Biasa", oldSub: ["✗ Lembik", 6.78, "x"], nw: "Terbaru", nwAt: 8.40, nwSub: ["✓ Pantul balik", 11.92, "y"] } },
-  { id: "p2", s: 13.74, e: 17.50, moves: [[13.74, 426], [14.998, 250]],
+  { id: "p2", s: 13.74, e: 17.50, moves: [[13.74, 1110]],
     chip: "Tepi kiri & kanan", title: ["Ada ", "spring besi", " fleksibel"], pulse: 15.34 },
-  { id: "p3", s: 17.50, e: 20.12, moves: [[17.50, 250]],
+  { id: "p3", s: 17.50, e: 20.12, moves: [[17.50, 1110]],
     chip: "Bila korang", title: ["Naik turun ", "tangga", ""], pulse: 17.80, pills: [["Banyak berjalan", 19.10, "w"]] },
-  { id: "p4", s: 20.12, e: 25.93, moves: [[20.12, 250], [21.98, 166], [24.114, 172]],
+  { id: "p4", s: 20.12, e: 25.93, moves: [[20.12, 1110]],
     chip: "Besi elastik", title: ["Bantu ", "boost", " pergerakan"], pulse: 21.72, pills: [["✓ Lutut stable bila bergerak", 24.16, "y"]] },
-  { id: "p5", s: 26.28, e: 31.66, moves: [[26.28, 260], [29.997, 330]],
+  { id: "p5", s: 26.28, e: 31.66, moves: [[26.28, 1110]],
     chip: "Bila melompat", title: ["Rasa ", "ringan", " & mudah"], pulse: 27.44, pills: [["✓ Kurang effort, jimat tenaga", 29.36, "y"]] },
-  { id: "p6", s: 33.20, e: 37.78, moves: [[33.20, 250]],
+  { id: "p6", s: 33.20, e: 37.78, moves: [[33.20, 1110]],
     chip: "Bahagian lutut", title: ["", "Silikon lembut", " bentuk bulat"], pulse: 33.20, pills: [["✓ Bagi cushion", 35.44, "y"], ["✓ Lock sendi lutut", 36.33, "y"]] },
-  { id: "p7", s: 38.10, e: 40.94, moves: [[38.10, 250], [39.456, 172]],
+  { id: "p7", s: 38.10, e: 40.94, moves: [[38.10, 1110]],
     chip: "Nak melutut kat lantai?", title: ["", "Tak sakit", " dah lepas ni"], pulse: 39.16 },
-  { id: "p8", s: 41.48, e: 46.32, moves: [[41.48, 172], [42.847, 1110]],
+  { id: "p8", s: 41.48, e: 46.32, moves: [[41.48, 1110]],
     chip: "Kain ni",
     stack: { old: "Macam tebal", nw: "Breathable", nwAt: 43.30 }, pills: [["✓ Pakai seharian pun selesa", 44.70, "y"]] },
-  { id: "p9", s: 46.72, e: 49.72, moves: [[46.72, 1110], [48.451, 172]],
+  { id: "p9", s: 46.72, e: 49.72, moves: [[46.72, 1110]],
     chip: "Sangat sesuai untuk", title: ["Yang kerap ", "travel", ""], pulse: 47.54, pills: [["✓ Kerja banyak bergerak", 48.40, "y"]] },
-  { id: "p10", s: 50.42, e: 54.58, moves: [[50.42, 1262]],
+  { id: "p10", s: 50.42, e: 54.58, moves: [[50.42, 1110]],
     chip: "Tak sure size?", title: ["", "Komen", " berat badan"], pulse: 51.50, pills: [["✓ Aku recommend size yang cun", 53.00, "y"]] },
-  { id: "p11", s: 55.20, e: DURATION, moves: [[55.20, 1262]],
+  { id: "p11", s: 55.20, e: DURATION, moves: [[55.20, 1110]],
     chip: "Sebelum size habis!", title: ["", "Check out", " kat link bawah ↓"], pulse: 56.20 },
 ];
 
