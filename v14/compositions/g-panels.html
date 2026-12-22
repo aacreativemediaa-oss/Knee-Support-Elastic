@@ -1,0 +1,180 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/anton-latin.woff2") format("woff2"); font-weight: 400; }
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .pnl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    /* panel column centred on x = 540 (safe area 60–940); no dark backing behind the panel */
+    .pw { position: absolute; left: 100px; top: 0; width: 880px; display: flex; flex-direction: column; align-items: center; gap: 8px; transform-origin: 50% 0; }
+    .row { display: flex; justify-content: center; align-items: flex-start; }
+    /* chip 20px: black, white text, uppercase */
+    .chip { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 20px; line-height: 1.2; text-transform: uppercase; letter-spacing: .5px;
+      color: #fff; background: #000; padding: 5px 14px 6px; border-radius: 6px; white-space: nowrap; }
+    /* title 34px: white with black outline, keyword in a yellow highlight */
+    .ttl { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 34px; line-height: 1.25; text-transform: uppercase; color: #fff;
+      -webkit-text-stroke: 6px #000; paint-order: stroke fill; white-space: nowrap; word-spacing: 3px; }
+    .key { display: inline-block; color: #000; -webkit-text-stroke: 0; background: #ffe600; border: 3px solid #000; border-radius: 6px; padding: 0 10px; margin: 0 2px; }
+    /* pills ✓ 30px */
+    .pill { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 30px; line-height: 1.2; color: #000; padding: 7px 22px 8px;
+      border: 3px solid #000; border-radius: 999px; white-space: nowrap; box-shadow: 0 4px 0 rgba(0,0,0,.55); }
+    .pill.y { background: #ffe600; } .pill.w { background: #fff; }
+    /* stack lama → baru: tiles 30px, small labels 20px */
+    .stack { gap: 14px; align-items: flex-start; }
+    .tcol { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+    .tile { font-family: "Anton", sans-serif; font-size: 30px; line-height: 1.25; text-transform: uppercase; color: #000; padding: 4px 22px 5px;
+      border: 3px solid #000; border-radius: 6px; white-space: nowrap; box-shadow: 0 4px 0 rgba(0,0,0,.55); }
+    .tile.w { background: #fff; } .tile.y { background: #ffe600; }
+    .arr { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 40px; line-height: 1.1; color: #fff; -webkit-text-stroke: 6px #000; paint-order: stroke fill; padding-top: 2px; }
+    .sub { font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 20px; line-height: 1.2; text-transform: uppercase; padding: 3px 10px 4px;
+      border: 2px solid #000; border-radius: 5px; white-space: nowrap; }
+    .sub.x { background: #fff; color: #e0161b; } .sub.y { background: #ffe600; color: #000; }
+  </style>
+  <div id="root" data-composition-id="g-panels" data-width="1080" data-height="1920">
+    <div id="p1" class="clip pnl" data-start="3.9" data-duration="10.19">
+      <div id="p1w" class="pw">
+        <div class="row"><span class="chip">Biasa vs terbaru</span></div>
+        <div class="row stack"><span id="p1o" class="tcol"><span class="tile w">Biasa</span><span id="p1os" class="sub x">✗ Lembik</span></span><span id="p1a" class="arr">→</span><span id="p1n" class="tcol"><span class="tile y">Terbaru</span><span id="p1ns" class="sub y">✓ Pantul balik</span></span></div>
+      </div>
+    </div>
+    <div id="p2" class="clip pnl" data-start="14.16" data-duration="2.51">
+      <div id="p2w" class="pw">
+        <div class="row"><span class="chip">Tepi kiri &amp; kanan</span></div>
+        <div class="row"><span class="ttl">Ada <span id="p2k" class="key">spring besi</span></span></div>
+      </div>
+    </div>
+    <div id="p3" class="clip pnl" data-start="17.36" data-duration="3.68">
+      <div id="p3w" class="pw">
+        <div class="row"><span class="chip">Bukan sekadar</span></div>
+        <div class="row stack"><span id="p3o" class="tcol"><span class="tile w">Compression je</span></span><span id="p3a" class="arr">→</span><span id="p3n" class="tcol"><span class="tile y">Boost pergerakan</span></span></div>
+      </div>
+    </div>
+    <div id="p4" class="clip pnl" data-start="21.58" data-duration="4.82">
+      <div id="p4w" class="pw">
+        <div class="row"><span class="chip">Bila korang</span></div>
+        <div class="row"><span class="ttl">Naik turun <span id="p4k" class="key">tangga</span></span></div>
+        <div class="row"><span id="p4p0" class="pill w">Banyak berjalan</span></div>
+        <div class="row"><span id="p4p1" class="pill y">✓ Besi elastic banyak membantu</span></div>
+      </div>
+    </div>
+    <div id="p5" class="clip pnl" data-start="26.48" data-duration="5.14">
+      <div id="p5w" class="pw">
+        <div class="row"><span class="chip">Bila melompat</span></div>
+        <div class="row"><span class="ttl">Rasa <span id="p5k" class="key">ringan</span> je</span></div>
+        <div class="row"><span id="p5p0" class="pill y">✓ Kurang effort, jimat tenaga</span></div>
+      </div>
+    </div>
+    <div id="p6" class="clip pnl" data-start="31.84" data-duration="4.23">
+      <div id="p6w" class="pw">
+        <div class="row"><span class="chip">Bahagian lutut</span></div>
+        <div class="row"><span class="ttl"><span id="p6k" class="key">Silikon lembut</span> bentuk bulat</span></div>
+        <div class="row"><span id="p6p0" class="pill y">✓ Bagi cushion</span></div>
+        <div class="row"><span id="p6p1" class="pill y">✓ Lock sendi lutut</span></div>
+      </div>
+    </div>
+    <div id="p7" class="clip pnl" data-start="36.22" data-duration="2.57">
+      <div id="p7w" class="pw">
+        <div class="row"><span class="chip">Nak melutut kat lantai?</span></div>
+        <div class="row"><span class="ttl"><span id="p7k" class="key">Tak sakit</span> dah lepas ni</span></div>
+      </div>
+    </div>
+    <div id="p8" class="clip pnl" data-start="38.96" data-duration="4.58">
+      <div id="p8w" class="pw">
+        <div class="row"><span class="chip">Kain dia</span></div>
+        <div class="row stack"><span id="p8o" class="tcol"><span class="tile w">Nampak tebal</span></span><span id="p8a" class="arr">→</span><span id="p8n" class="tcol"><span class="tile y">Breathable</span></span></div>
+        <div class="row"><span id="p8p0" class="pill y">✓ Pakai seharian pun selesa</span></div>
+      </div>
+    </div>
+    <div id="p9" class="clip pnl" data-start="43.54" data-duration="2.88">
+      <div id="p9w" class="pw">
+        <div class="row"><span class="chip">Sesuai untuk</span></div>
+        <div class="row"><span class="ttl">Yang kerap <span id="p9k" class="key">travel</span></span></div>
+        <div class="row"><span id="p9p0" class="pill y">✓ Kerja banyak berjalan</span></div>
+      </div>
+    </div>
+    <div id="p10" class="clip pnl" data-start="47.02" data-duration="4.17">
+      <div id="p10w" class="pw">
+        <div class="row"><span class="chip">Tak sure size?</span></div>
+        <div class="row"><span class="ttl"><span id="p10k" class="key">Komen</span> berat badan</span></div>
+        <div class="row"><span id="p10p0" class="pill y">✓ Aku recommend size yang cun</span></div>
+      </div>
+    </div>
+    <div id="p11" class="clip pnl" data-start="51.5" data-duration="3.12">
+      <div id="p11w" class="pw">
+        <div class="row"><span class="chip">Sebelum habis!</span></div>
+        <div class="row"><span class="ttl">Tekan <span id="p11k" class="key">beg kuning</span></span></div>
+        <div class="row"><span id="p11p0" class="pill y">✓ Check out sekarang</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // half the width of the arrow + new tile (+ 2 × 14px gap): the old tile's offset while it is shown alone
+    const sh = (id) => (document.getElementById(id + "a").offsetWidth + document.getElementById(id + "n").offsetWidth + 28) / 2;
+    tl.set("#p1w", { y: 1110 }, 3.9);
+    tl.fromTo("#p1w", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(2.2)" }, 3.9);
+    tl.set("#p1o", { x: () => sh("p1") }, 3.9);
+    tl.fromTo("#p1o", { x: () => sh("p1") }, { x: 0, duration: 0.3, ease: "power3.inOut", immediateRender: false }, 10.4);
+    tl.fromTo("#p1a", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.2, ease: "power3.out" }, 10.44);
+    tl.fromTo("#p1n", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(2.2)" }, 10.52);
+    tl.fromTo("#p1n", { scale: 1 }, { keyframes: [{ scale: 1.12, duration: 0.1 }, { scale: 1, duration: 0.18 }], immediateRender: false }, 10.82);
+    tl.fromTo("#p1os", { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.2, ease: "power3.out" }, 7.07);
+    tl.fromTo("#p1ns", { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.2, ease: "power3.out" }, 12.34);
+    tl.fromTo("#p1w", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power2.in", immediateRender: false }, 13.87);
+    tl.set("#p2w", { y: 1110 }, 14.16);
+    tl.fromTo("#p2w", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(2.2)" }, 14.16);
+    tl.fromTo("#p2k", { scale: 1 }, { keyframes: [{ scale: 1.16, duration: 0.1 }, { scale: 1, duration: 0.18 }], immediateRender: false }, 14.16);
+    tl.fromTo("#p2w", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power2.in", immediateRender: false }, 16.45);
+    tl.set("#p3w", { y: 1110 }, 17.36);
+    tl.fromTo("#p3w", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(2.2)" }, 17.36);
+    tl.set("#p3o", { x: () => sh("p3") }, 17.36);
+    tl.fromTo("#p3o", { x: () => sh("p3") }, { x: 0, duration: 0.3, ease: "power3.inOut", immediateRender: false }, 19.18);
+    tl.fromTo("#p3a", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.2, ease: "power3.out" }, 19.22);
+    tl.fromTo("#p3n", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(2.2)" }, 19.3);
+    tl.fromTo("#p3n", { scale: 1 }, { keyframes: [{ scale: 1.12, duration: 0.1 }, { scale: 1, duration: 0.18 }], immediateRender: false }, 19.6);
+    tl.fromTo("#p3w", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power2.in", immediateRender: false }, 20.82);
+    tl.set("#p4w", { y: 1110 }, 21.58);
+    tl.fromTo("#p4w", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(2.2)" }, 21.58);
+    tl.fromTo("#p4k", { scale: 1 }, { keyframes: [{ scale: 1.16, duration: 0.1 }, { scale: 1, duration: 0.18 }], immediateRender: false }, 21.88);
+    tl.fromTo("#p4p0", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.26, ease: "back.out(1.8)" }, 23.18);
+    tl.fromTo("#p4p1", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.26, ease: "back.out(1.8)" }, 24.34);
+    tl.fromTo("#p4w", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power2.in", immediateRender: false }, 26.18);
+    tl.set("#p5w", { y: 1110 }, 26.48);
+    tl.fromTo("#p5w", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(2.2)" }, 26.48);
+    tl.fromTo("#p5k", { scale: 1 }, { keyframes: [{ scale: 1.16, duration: 0.1 }, { scale: 1, duration: 0.18 }], immediateRender: false }, 27.4);
+    tl.fromTo("#p5p0", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.26, ease: "back.out(1.8)" }, 28.4);
+    tl.fromTo("#p5w", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power2.in", immediateRender: false }, 31.4);
+    tl.set("#p6w", { y: 1110 }, 31.84);
+    tl.fromTo("#p6w", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(2.2)" }, 31.84);
+    tl.fromTo("#p6k", { scale: 1 }, { keyframes: [{ scale: 1.16, duration: 0.1 }, { scale: 1, duration: 0.18 }], immediateRender: false }, 31.84);
+    tl.fromTo("#p6p0", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.26, ease: "back.out(1.8)" }, 33.8);
+    tl.fromTo("#p6p1", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.26, ease: "back.out(1.8)" }, 34.64);
+    tl.fromTo("#p6w", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power2.in", immediateRender: false }, 35.85);
+    tl.set("#p7w", { y: 1110 }, 36.22);
+    tl.fromTo("#p7w", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(2.2)" }, 36.22);
+    tl.fromTo("#p7k", { scale: 1 }, { keyframes: [{ scale: 1.16, duration: 0.1 }, { scale: 1, duration: 0.18 }], immediateRender: false }, 37.2);
+    tl.fromTo("#p7w", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power2.in", immediateRender: false }, 38.57);
+    tl.set("#p8w", { y: 1110 }, 38.96);
+    tl.fromTo("#p8w", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(2.2)" }, 38.96);
+    tl.set("#p8o", { x: () => sh("p8") }, 38.96);
+    tl.fromTo("#p8o", { x: () => sh("p8") }, { x: 0, duration: 0.3, ease: "power3.inOut", immediateRender: false }, 40.3);
+    tl.fromTo("#p8a", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.2, ease: "power3.out" }, 40.34);
+    tl.fromTo("#p8n", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(2.2)" }, 40.42);
+    tl.fromTo("#p8n", { scale: 1 }, { keyframes: [{ scale: 1.12, duration: 0.1 }, { scale: 1, duration: 0.18 }], immediateRender: false }, 40.72);
+    tl.fromTo("#p8p0", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.26, ease: "back.out(1.8)" }, 41.88);
+    tl.fromTo("#p8w", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power2.in", immediateRender: false }, 43.32);
+    tl.set("#p9w", { y: 1110 }, 43.54);
+    tl.fromTo("#p9w", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(2.2)" }, 43.54);
+    tl.fromTo("#p9k", { scale: 1 }, { keyframes: [{ scale: 1.16, duration: 0.1 }, { scale: 1, duration: 0.18 }], immediateRender: false }, 44.52);
+    tl.fromTo("#p9p0", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.26, ease: "back.out(1.8)" }, 45.2);
+    tl.fromTo("#p9w", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power2.in", immediateRender: false }, 46.2);
+    tl.set("#p10w", { y: 1110 }, 47.02);
+    tl.fromTo("#p10w", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(2.2)" }, 47.02);
+    tl.fromTo("#p10k", { scale: 1 }, { keyframes: [{ scale: 1.16, duration: 0.1 }, { scale: 1, duration: 0.18 }], immediateRender: false }, 48.02);
+    tl.fromTo("#p10p0", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.26, ease: "back.out(1.8)" }, 49.64);
+    tl.fromTo("#p10w", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power2.in", immediateRender: false }, 50.97);
+    tl.set("#p11w", { y: 1110 }, 51.5);
+    tl.fromTo("#p11w", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(2.2)" }, 51.5);
+    tl.fromTo("#p11k", { scale: 1 }, { keyframes: [{ scale: 1.16, duration: 0.1 }, { scale: 1, duration: 0.18 }], immediateRender: false }, 52.68);
+    tl.fromTo("#p11p0", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.26, ease: "back.out(1.8)" }, 53.34);
+    window.__timelines["g-panels"] = tl;
+  </script>
+</template>
